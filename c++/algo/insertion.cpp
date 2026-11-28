@@ -1,6 +1,10 @@
+#include <vector>
+using namespace std;
+
 int largestRectangleArea(vector<int> &heights) {
     int hight = heights.size();
     int maxarea = 0;
+
     for (int i = 0; i < hight; i++) {
 
         int height = heights[i];

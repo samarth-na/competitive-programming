@@ -13,7 +13,7 @@ bool isAnagram(string s, string t) {
     cout << "start" << endl;
 
     cout << "start" << endl;
-    for (int i = 0; i < t.size(); i++) {
+    for (std::__cxx11::basic_string<char>::size_type i = 0; i < t.size(); i++) {
         cout << i << endl;
 
         if (!seen.count(t[i])) {
@@ -22,7 +22,7 @@ bool isAnagram(string s, string t) {
             seen[t[i]]++;
         }
     }
-    for (int i = 0; i < s.size(); i++) {
+    for (std::__cxx11::basic_string<char>::size_type i = 0; i < s.size(); i++) {
         if (seen.count(s[i])) {
             seen[s[i]]--;
         }
